@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Associate 회원가입 성공</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-gray-100 flex items-center justify-center min-h-screen">
+        <main class="bg-white p-8 rounded-lg shadow-md w-full max-w-md">
+            <header class="mb-6 text-center">
+                <h1 class="text-2xl font-bold text-blue-600">Associate 회원가입</h1>
+                <p class="text-gray-500 mt-1">회원가입을 성공적으로 마쳤습니다</p>
+            </header>
+            <button type="button" id="sign-in"
+                class="w-full bg-blue-600 text-white p-2 rounded hover:bg-blue-700 transition-colors">
+                돌아가기
+            </button>
+        </main>
+    </body>
+        <script>
+            // 이벤트 리스너
+            document.getElementById("sign-in").addEventListener("click", async (e) => {
+                e.preventDefault();
+
+                window.location.href = "/";
+            });
+        </script>
+</html>

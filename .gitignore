@@ -1,0 +1,14 @@
+# OS 및 시스템 폴더
+.DS_Store
+Thumbs.db
+
+# 개발 환경 폴더 및 파일 (각자의 환경에 맞게 추가)
+/node_modules/
+/vendor/
+/build/
+.idea/
+.vscode/
+
+# 사용자 설정 파일
+.gitconfig
+.bash_history
